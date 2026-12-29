@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-labelledby="typingTitle typingDesc">
+  <title id="typingTitle">Professional focus of Shiva Bhandari</title>
+  <desc id="typingDesc">Animated terminal typing through five areas of professional focus: IT Support Specialist; Microsoft 365 Administrator; Azure and Infrastructure Enthusiast; Systems Troubleshooting; Networking and Virtualization. These describe areas of professional focus, not separate job titles.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07101F"/>
+      <stop offset="0.6" stop-color="#081120"/>
+      <stop offset="1" stop-color="#0B0A1C"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+
+    <linearGradient id="cursor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#7DD3FC" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="900" height="160" rx="24"/>
+    </clipPath>
+
+    <clipPath id="typeClip1">
+      <rect x="226" y="80" width="0" height="56">
+        <animate attributeName="width" values="0;385;385;0;0" keyTimes="0;0.08636;0.18182;0.2;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip2">
+      <rect x="226" y="80" width="0" height="56">
+        <animate attributeName="width" values="0;0;491;491;0;0" keyTimes="0;0.2;0.28636;0.38182;0.4;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip3">
+      <rect x="226" y="80" width="0" height="56">
+        <animate attributeName="width" values="0;0;597;597;0;0" keyTimes="0;0.4;0.48636;0.58182;0.6;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip4">
+      <rect x="226" y="80" width="0" height="56">
+        <animate attributeName="width" values="0;0;420;420;0;0" keyTimes="0;0.6;0.68636;0.78182;0.8;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip5">
+      <rect x="226" y="80" width="0" height="56">
+        <animate attributeName="width" values="0;0;491;491;0" keyTimes="0;0.8;0.88636;0.98182;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: ui-monospace, "SFMono-Regular", "Cascadia Code", "Segoe UI Mono", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="160" fill="url(#bg)"/>
+    <rect width="900" height="160" fill="url(#grid)"/>
+    <ellipse cx="150" cy="80" rx="260" ry="160" fill="url(#glowCyan)"/>
+    <ellipse cx="780" cy="150" rx="280" ry="150" fill="url(#glowViolet)"/>
+
+    <!-- Header -->
+    <rect x="40" y="20" width="3.5" height="15" rx="1.75" fill="#22D3EE"/>
+    <text x="52" y="33" class="mono" font-size="13.5" font-weight="700" letter-spacing="2" fill="#22D3EE">PROFESSIONAL FOCUS</text>
+    <text x="860" y="33" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.2" fill="#94A3B8">// AREAS OF PROFESSIONAL FOCUS</text>
+    <line x1="40" y1="49" x2="860" y2="49" stroke="#94A3B8" stroke-opacity="0.14"/>
+
+    <!-- Prompt -->
+    <text x="40" y="115" class="mono" font-size="14.5" letter-spacing="0.2">
+      <tspan fill="#22D3EE">shiva@melbourne</tspan><tspan fill="#64748B">:~$</tspan>
+    </text>
+
+    <!-- Typing phrases -->
+    <g clip-path="url(#typeClip1)">
+      <text x="226" y="116" class="mono" font-size="29" font-weight="700" fill="#F8FAFC" textLength="371" lengthAdjust="spacing">IT Support Specialist</text>
+    </g>
+    <g clip-path="url(#typeClip2)">
+      <text x="226" y="116" class="mono" font-size="29" font-weight="700" fill="#F8FAFC" textLength="477" lengthAdjust="spacing">Microsoft 365 Administrator</text>
+    </g>
+    <g clip-path="url(#typeClip3)">
+      <text x="226" y="116" class="mono" font-size="29" font-weight="700" fill="#F8FAFC" textLength="583" lengthAdjust="spacing">Azure &amp; Infrastructure Enthusiast</text>
+    </g>
+    <g clip-path="url(#typeClip4)">
+      <text x="226" y="116" class="mono" font-size="29" font-weight="700" fill="#F8FAFC" textLength="406" lengthAdjust="spacing">Systems Troubleshooting</text>
+    </g>
+    <g clip-path="url(#typeClip5)">
+      <text x="226" y="116" class="mono" font-size="29" font-weight="700" fill="#F8FAFC" textLength="477" lengthAdjust="spacing">Networking &amp; Virtualization</text>
+    </g>
+
+    <!-- Typing caret -->
+    <rect x="226" y="89" width="10" height="35" rx="2" fill="url(#cursor)">
+      <animate attributeName="x" values="226;609;609;226;715;715;226;821;821;226;644;644;226;715;715;226" keyTimes="0;0.08636;0.18182;0.2;0.28636;0.38182;0.4;0.48636;0.58182;0.6;0.68636;0.78182;0.8;0.88636;0.98182;1" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="1.06s" repeatCount="indefinite" calcMode="discrete"/>
+    </rect>
+
+    <!-- Progress segments -->
+    <g>
+      <rect x="40" y="140" width="156" height="3" rx="1.5" fill="url(#accent)" opacity="0.16"/>
+      <rect x="40" y="140" width="0" height="3" rx="1.5" fill="url(#accent)">
+        <animate attributeName="width" values="0;156;0;0" keyTimes="0;0.2;0.2001;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="206" y="140" width="156" height="3" rx="1.5" fill="url(#accent)" opacity="0.16"/>
+      <rect x="206" y="140" width="0" height="3" rx="1.5" fill="url(#accent)">
+        <animate attributeName="width" values="0;0;156;0;0" keyTimes="0;0.2;0.4;0.4001;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="372" y="140" width="156" height="3" rx="1.5" fill="url(#accent)" opacity="0.16"/>
+      <rect x="372" y="140" width="0" height="3" rx="1.5" fill="url(#accent)">
+        <animate attributeName="width" values="0;0;156;0;0" keyTimes="0;0.4;0.6;0.6001;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="538" y="140" width="156" height="3" rx="1.5" fill="url(#accent)" opacity="0.16"/>
+      <rect x="538" y="140" width="0" height="3" rx="1.5" fill="url(#accent)">
+        <animate attributeName="width" values="0;0;156;0;0" keyTimes="0;0.6;0.8;0.8001;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="704" y="140" width="156" height="3" rx="1.5" fill="url(#accent)" opacity="0.16"/>
+      <rect x="704" y="140" width="0" height="3" rx="1.5" fill="url(#accent)">
+        <animate attributeName="width" values="0;0;156;0" keyTimes="0;0.8;0.9999;1" dur="22s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Frame and glint -->
+    <rect x="1" y="1" width="898" height="158" rx="23" fill="none" stroke="url(#frame)" stroke-width="1.5"/>
+    <rect y="2" width="160" height="2" rx="1" fill="url(#glint)" opacity="0.9">
+      <animate attributeName="x" values="-160;900" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

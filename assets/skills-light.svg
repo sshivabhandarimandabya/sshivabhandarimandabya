@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" role="img" aria-labelledby="skillsTitle skillsDesc">
+  <title id="skillsTitle">Technical skills dashboard</title>
+  <desc id="skillsDesc">Animated dashboard of six skill panels. Microsoft and Cloud: Microsoft 365, Microsoft Azure, Azure AD, Microsoft Intune, Exchange, SharePoint, Microsoft Teams. Systems Administration: Active Directory, Windows 10, Windows 11, Windows Server 2022/2025, Hyper-V. Networking: TCP/IP, DHCP, DNS, Routers, Switches, Remote access connectivity. IT Service Management: ServiceNow, Jira Service Management, Kaseya, OS Ticketing, RMM. Backup and Recovery: Altaro, IDrive, Windows Backup, Office 365 Backup. Hardware and Infrastructure: Hardware installation, PC assembly, Hardware upgrades, Configuration, Maintenance, Troubleshooting. No ratings or percentages.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#F4F8FF"/>
+      <stop offset="1" stop-color="#F5F1FF"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.97"/>
+      <stop offset="1" stop-color="#F6FAFF" stop-opacity="0.97"/>
+    </linearGradient>
+
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.38"/>
+      <stop offset="0.45" stop-color="#60A5FA" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#0891B2" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1D4ED8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="900" height="570" rx="24"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: ui-monospace, "SFMono-Regular", "Cascadia Code", "Segoe UI Mono", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      .title {
+        font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        font-size: 16.5px;
+        font-weight: 700;
+        fill: #0F172A;
+      }
+      .ctext {
+        font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        fill: #334155;
+      }
+      .count {
+        font-family: ui-monospace, "SFMono-Regular", "Cascadia Code", "Segoe UI Mono", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        fill: currentColor;
+      }
+      .panel {
+        stroke: currentColor;
+        stroke-opacity: 0.35;
+        stroke-width: 1.4;
+      }
+      .accent-line {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.6;
+        stroke-opacity: 0.8;
+        stroke-linecap: round;
+      }
+      .icon-tile {
+        fill: currentColor;
+        fill-opacity: 0.1;
+        stroke: currentColor;
+        stroke-opacity: 0.35;
+        stroke-width: 1.1;
+      }
+      .icon {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .count-pill {
+        fill: currentColor;
+        fill-opacity: 0.1;
+        stroke: currentColor;
+        stroke-opacity: 0.4;
+        stroke-width: 1.1;
+      }
+      .chip {
+        fill: currentColor;
+        fill-opacity: 0.06;
+        stroke: currentColor;
+        stroke-opacity: 0.25;
+        stroke-width: 1;
+      }
+      .dot {
+        fill: currentColor;
+        stroke: none;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="570" fill="url(#bg)"/>
+    <rect width="900" height="570" fill="url(#grid)"/>
+    <ellipse cx="150" cy="120" rx="320" ry="230" fill="url(#glowCyan)"/>
+    <ellipse cx="770" cy="540" rx="340" ry="240" fill="url(#glowViolet)"/>
+
+    <!-- Header -->
+    <rect x="40" y="20" width="3.5" height="15" rx="1.75" fill="#2563EB"/>
+    <text x="52" y="33" class="mono" font-size="13.5" font-weight="700" letter-spacing="2" fill="#1D4ED8">SKILLS.DASHBOARD</text>
+    <text x="860" y="33" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.2" fill="#64748B">// 06 CATEGORIES · 33 CAPABILITIES</text>
+    <line x1="40" y1="49" x2="860" y2="49" stroke="#0F172A" stroke-opacity="0.10"/>
+
+    <!-- 01 Microsoft & Cloud -->
+    <g opacity="0" color="#0E7490">
+      <animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <rect class="panel" x="40" y="62" width="400" height="142" rx="14" fill="url(#panel)"/>
+      <line class="accent-line" x1="56" y1="63.2" x2="150" y2="63.2"/>
+      <rect class="icon-tile" x="52" y="74" width="28" height="28" rx="8"/>
+      <g transform="translate(66 88)">
+        <path class="icon" d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" transform="translate(-9.8 -9.8) scale(0.82)"/>
+      </g>
+      <text class="title" x="90" y="93">Microsoft &amp; Cloud</text>
+      <rect class="count-pill" x="364" y="77" width="66" height="22" rx="11"/>
+      <text class="count" x="397" y="92" text-anchor="middle">7 SKILLS</text>
+      <rect class="chip" x="50" y="112" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="121.5" r="2"/><text class="ctext" x="68" y="124.9">Microsoft 365</text>
+      <rect class="chip" x="244" y="112" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="121.5" r="2"/><text class="ctext" x="262" y="124.9">Microsoft Azure</text>
+      <rect class="chip" x="50" y="134" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="143.5" r="2"/><text class="ctext" x="68" y="146.9">Azure AD</text>
+      <rect class="chip" x="244" y="134" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="143.5" r="2"/><text class="ctext" x="262" y="146.9">Microsoft Intune</text>
+      <rect class="chip" x="50" y="156" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="165.5" r="2"/><text class="ctext" x="68" y="168.9">Exchange</text>
+      <rect class="chip" x="244" y="156" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="165.5" r="2"/><text class="ctext" x="262" y="168.9">SharePoint</text>
+      <rect class="chip" x="50" y="178" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="187.5" r="2"/><text class="ctext" x="68" y="190.9">Microsoft Teams</text>
+    </g>
+
+    <!-- 02 Systems Administration -->
+    <g opacity="0" color="#6D28D9">
+      <animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.27s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.27s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <rect class="panel" x="460" y="62" width="400" height="142" rx="14" fill="url(#panel)"/>
+      <line class="accent-line" x1="476" y1="63.2" x2="570" y2="63.2"/>
+      <rect class="icon-tile" x="472" y="74" width="28" height="28" rx="8"/>
+      <g class="icon" transform="translate(486 88)">
+        <rect x="-9" y="-7.5" width="12" height="8.5" rx="1.8"/>
+        <path d="M-5 5h4M-3 1v4"/>
+        <rect x="5.5" y="-7.5" width="4" height="13" rx="1.4"/>
+        <path d="M7.5 -4.5v0.01M7.5 -1.5v0.01"/>
+      </g>
+      <text class="title" x="510" y="93">Systems Administration</text>
+      <rect class="count-pill" x="784" y="77" width="66" height="22" rx="11"/>
+      <text class="count" x="817" y="92" text-anchor="middle">5 SKILLS</text>
+      <rect class="chip" x="470" y="112" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="121.5" r="2"/><text class="ctext" x="488" y="124.9">Active Directory</text>
+      <rect class="chip" x="664" y="112" width="186" height="19" rx="5.5"/><circle class="dot" cx="674.5" cy="121.5" r="2"/><text class="ctext" x="682" y="124.9">Windows 10</text>
+      <rect class="chip" x="470" y="134" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="143.5" r="2"/><text class="ctext" x="488" y="146.9">Windows 11</text>
+      <rect class="chip" x="664" y="134" width="186" height="19" rx="5.5"/><circle class="dot" cx="674.5" cy="143.5" r="2"/><text class="ctext" x="682" y="146.9">Windows Server 2022/2025</text>
+      <rect class="chip" x="470" y="156" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="165.5" r="2"/><text class="ctext" x="488" y="168.9">Hyper-V</text>
+    </g>
+
+    <!-- 03 Networking -->
+    <g opacity="0" color="#047857">
+      <animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.39s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.39s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <rect class="panel" x="40" y="218" width="400" height="142" rx="14" fill="url(#panel)"/>
+      <line class="accent-line" x1="56" y1="219.2" x2="150" y2="219.2"/>
+      <rect class="icon-tile" x="52" y="230" width="28" height="28" rx="8"/>
+      <g class="icon" transform="translate(66 244)">
+        <circle cx="-6.5" cy="-5" r="2.6"/>
+        <circle cx="6.5" cy="-5" r="2.6"/>
+        <circle cx="0" cy="6" r="2.6"/>
+        <path d="M-4.2 -3.2L-1.6 3.8M4.2 -3.2L1.6 3.8M-3.9 -5H3.9"/>
+      </g>
+      <text class="title" x="90" y="249">Networking</text>
+      <rect class="count-pill" x="364" y="233" width="66" height="22" rx="11"/>
+      <text class="count" x="397" y="248" text-anchor="middle">6 SKILLS</text>
+      <rect class="chip" x="50" y="268" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="277.5" r="2"/><text class="ctext" x="68" y="280.9">TCP/IP</text>
+      <rect class="chip" x="244" y="268" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="277.5" r="2"/><text class="ctext" x="262" y="280.9">DHCP</text>
+      <rect class="chip" x="50" y="290" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="299.5" r="2"/><text class="ctext" x="68" y="302.9">DNS</text>
+      <rect class="chip" x="244" y="290" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="299.5" r="2"/><text class="ctext" x="262" y="302.9">Routers</text>
+      <rect class="chip" x="50" y="312" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="321.5" r="2"/><text class="ctext" x="68" y="324.9">Switches</text>
+      <rect class="chip" x="244" y="312" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="321.5" r="2"/><text class="ctext" x="262" y="324.9">Remote access connectivity</text>
+    </g>
+
+    <!-- 04 IT Service Management -->
+    <g opacity="0" color="#2563EB">
+      <animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.51s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.51s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <rect class="panel" x="460" y="218" width="400" height="142" rx="14" fill="url(#panel)"/>
+      <line class="accent-line" x1="476" y1="219.2" x2="570" y2="219.2"/>
+      <rect class="icon-tile" x="472" y="230" width="28" height="28" rx="8"/>
+      <g class="icon" transform="translate(486 244)">
+        <path d="M-7 1v-2a7 7 0 0 1 14 0v2"/>
+        <rect x="-9.5" y="0.5" width="4.2" height="6.5" rx="1.8"/>
+        <rect x="5.3" y="0.5" width="4.2" height="6.5" rx="1.8"/>
+        <path d="M7.4 7v1.2a2.6 2.6 0 0 1-2.6 2.6H2"/>
+      </g>
+      <text class="title" x="510" y="249">IT Service Management</text>
+      <rect class="count-pill" x="784" y="233" width="66" height="22" rx="11"/>
+      <text class="count" x="817" y="248" text-anchor="middle">5 SKILLS</text>
+      <rect class="chip" x="470" y="268" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="277.5" r="2"/><text class="ctext" x="488" y="280.9">ServiceNow</text>
+      <rect class="chip" x="664" y="268" width="186" height="19" rx="5.5"/><circle class="dot" cx="674.5" cy="277.5" r="2"/><text class="ctext" x="682" y="280.9">Jira Service Management</text>
+      <rect class="chip" x="470" y="290" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="299.5" r="2"/><text class="ctext" x="488" y="302.9">Kaseya</text>
+      <rect class="chip" x="664" y="290" width="186" height="19" rx="5.5"/><circle class="dot" cx="674.5" cy="299.5" r="2"/><text class="ctext" x="682" y="302.9">OS Ticketing</text>
+      <rect class="chip" x="470" y="312" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="321.5" r="2"/><text class="ctext" x="488" y="324.9">RMM</text>
+    </g>
+
+    <!-- 05 Backup & Recovery -->
+    <g opacity="0" color="#0F766E">
+      <animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.63s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.63s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <rect class="panel" x="40" y="374" width="400" height="142" rx="14" fill="url(#panel)"/>
+      <line class="accent-line" x1="56" y1="375.2" x2="150" y2="375.2"/>
+      <rect class="icon-tile" x="52" y="386" width="28" height="28" rx="8"/>
+      <g class="icon" transform="translate(66 400)">
+        <path d="M0-9l6.5 2.5v4.4c0 4.2-2.7 6.9-6.5 8.6-3.8-1.7-6.5-4.4-6.5-8.6v-4.4L0-9z"/>
+        <path d="M-2.8-0.2l2 2.1 3.7-3.9"/>
+      </g>
+      <text class="title" x="90" y="405">Backup &amp; Recovery</text>
+      <rect class="count-pill" x="364" y="389" width="66" height="22" rx="11"/>
+      <text class="count" x="397" y="404" text-anchor="middle">4 SKILLS</text>
+      <rect class="chip" x="50" y="424" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="433.5" r="2"/><text class="ctext" x="68" y="436.9">Altaro</text>
+      <rect class="chip" x="244" y="424" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="433.5" r="2"/><text class="ctext" x="262" y="436.9">IDrive</text>
+      <rect class="chip" x="50" y="446" width="186" height="19" rx="5.5"/><circle class="dot" cx="60.5" cy="455.5" r="2"/><text class="ctext" x="68" y="458.9">Windows Backup</text>
+      <rect class="chip" x="244" y="446" width="186" height="19" rx="5.5"/><circle class="dot" cx="254.5" cy="455.5" r="2"/><text class="ctext" x="262" y="458.9">Office 365 Backup</text>
+    </g>
+
+    <!-- 06 Hardware & Infrastructure -->
+    <g opacity="0" color="#475569">
+      <animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.75s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.75s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1"/>
+      <rect class="panel" x="460" y="374" width="400" height="142" rx="14" fill="url(#panel)"/>
+      <line class="accent-line" x1="476" y1="375.2" x2="570" y2="375.2"/>
+      <rect class="icon-tile" x="472" y="386" width="28" height="28" rx="8"/>
+      <g class="icon" transform="translate(486 400)">
+        <rect x="-6" y="-6" width="12" height="12" rx="2"/>
+        <rect x="-2.6" y="-2.6" width="5.2" height="5.2" rx="0.9"/>
+        <path d="M-3.5-9v3M0-9v3M3.5-9v3M-3.5 6v3M0 6v3M3.5 6v3M-9-3.5h3M-9 0h3M-9 3.5h3M6-3.5h3M6 0h3M6 3.5h3"/>
+      </g>
+      <text class="title" x="510" y="405">Hardware &amp; Infrastructure</text>
+      <rect class="count-pill" x="784" y="389" width="66" height="22" rx="11"/>
+      <text class="count" x="817" y="404" text-anchor="middle">6 SKILLS</text>
+      <rect class="chip" x="470" y="424" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="433.5" r="2"/><text class="ctext" x="488" y="436.9">Hardware installation</text>
+      <rect class="chip" x="664" y="424" width="186" height="19" rx="5.5"/><circle class="dot" cx="674.5" cy="433.5" r="2"/><text class="ctext" x="682" y="436.9">PC assembly</text>
+      <rect class="chip" x="470" y="446" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="455.5" r="2"/><text class="ctext" x="488" y="458.9">Hardware upgrades</text>
+      <rect class="chip" x="664" y="446" width="186" height="19" rx="5.5"/><circle class="dot" cx="674.5" cy="455.5" r="2"/><text class="ctext" x="682" y="458.9">Configuration</text>
+      <rect class="chip" x="470" y="468" width="186" height="19" rx="5.5"/><circle class="dot" cx="480.5" cy="477.5" r="2"/><text class="ctext" x="488" y="480.9">Maintenance</text>
+      <rect class="chip" x="664" y="468" width="186" height="19" rx="5.5"/><circle class="dot" cx="674.5" cy="477.5" r="2"/><text class="ctext" x="682" y="480.9">Troubleshooting</text>
+    </g>
+
+    <!-- Footer prompt -->
+    <line x1="40" y1="528" x2="860" y2="528" stroke="#0F172A" stroke-opacity="0.10"/>
+    <text x="40" y="549" class="mono" font-size="12.5" letter-spacing="0.2">
+      <tspan fill="#0E7490">shiva@melbourne</tspan><tspan fill="#64748B">:~$ </tspan><tspan fill="#0F172A">skills --overview</tspan><tspan fill="#2563EB">▌<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/></tspan>
+    </text>
+    <text x="860" y="549" text-anchor="end" class="mono" font-size="12" letter-spacing="1.2" fill="#047857" fill-opacity="0.9">[ 33 CAPABILITIES INDEXED ]</text>
+
+    <!-- Frame and glint -->
+    <rect x="1" y="1" width="898" height="568" rx="23" fill="none" stroke="url(#frame)" stroke-width="1.5"/>
+    <rect y="2" width="160" height="2" rx="1" fill="url(#glint)" opacity="0.9">
+      <animate attributeName="x" values="-160;900" dur="6.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
